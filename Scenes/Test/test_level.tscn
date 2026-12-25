@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dixeqaiqobahh"]
+
+[ext_resource type="Script" uid="uid://bx2vanijoed1t" path="res://Scenes/Test/test_level.gd" id="1_3p48g"]
+[ext_resource type="PackedScene" uid="uid://ecmsewba8pej" path="res://Scenes/Terrain/terrain.tscn" id="1_ykxrc"]
+[ext_resource type="PackedScene" uid="uid://btc1elx6plov2" path="res://Scenes/Player/character_body_2d.tscn" id="2_ir44m"]
+
+[node name="TestLevel" type="Node2D" unique_id=1812340963]
+script = ExtResource("1_3p48g")
+
+[node name="Terrain" parent="." unique_id=248565040 instance=ExtResource("1_ykxrc")]
+
+[node name="CharacterBody2D" parent="." unique_id=2005535549 instance=ExtResource("2_ir44m")]
+
+[node name="Timer" type="Timer" parent="." unique_id=869677843]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
