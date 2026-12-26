@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0qaxrjvrduqh"
-path="res://.godot/imported/dungeon_16x16.png-133b0632e993ae8806d90f9652c0c445.ctex"
+uid="uid://cac1ff0vw0vde"
+path="res://.godot/imported/sprite_0_0.png-7d625ffb33870045b495f73e607384ca.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Tileset/dungeon_16x16.png"
-dest_files=["res://.godot/imported/dungeon_16x16.png-133b0632e993ae8806d90f9652c0c445.ctex"]
+source_file="res://Assets/Tileset/editor-sprites/sprite_0_0.png"
+dest_files=["res://.godot/imported/sprite_0_0.png-7d625ffb33870045b495f73e607384ca.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://ecmsewba8pej"]
 
 [ext_resource type="Script" uid="uid://dqul1qc1ei3u5" path="res://Scenes/Terrain/terrain.gd" id="1_mdyfl"]
-[ext_resource type="Texture2D" uid="uid://d0qaxrjvrduqh" path="res://Assets/Tileset/dungeon_16x16.png" id="1_r3lpf"]
+[ext_resource type="Texture2D" uid="uid://d0qaxrjvrduqh" path="res://scripts/python_sprite_extractor/dungeon_16x16.png" id="1_r3lpf"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dvp46"]
 texture = ExtResource("1_r3lpf")
@@ -63,7 +63,7 @@ border_color = Color(0, 0, 0, 1)
 
 [node name="Terrain" type="TileMapLayer" unique_id=248565040]
 texture_filter = 1
-tile_map_data = PackedByteArray("AAAHAAcAAAADAAMAAAABAAkAAAAAAAMAAAACAAkAAAAAAAMAAAADAAkAAAAAAAMAAAAEAAkAAAAAAAMAAAAEAAoAAAAAAAMAAAADAAoAAAAAAAMAAAACAAoAAAAAAAMAAAABAAoAAAAAAAMAAAAHAAYAAAAAAAMAAAAIAAYAAAAAAAMAAAAJAAYAAAAAAAMAAAAKAAYAAAAAAAMAAAAKAAUAAAAAAAMAAAAJAAUAAAAAAAMAAAAIAAUAAAAAAAMAAAAHAAUAAAAAAAMAAAAAAAIAAAAAAAMAAAA=")
+tile_map_data = PackedByteArray("AAABAAkAAAAAAAMAAAACAAkAAAAAAAMAAAADAAkAAAAAAAMAAAAEAAkAAAAAAAMAAAAEAAoAAAAAAAMAAAADAAoAAAAAAAMAAAACAAoAAAAAAAMAAAABAAoAAAAAAAMAAAAHAAYAAAAAAAMAAAAIAAYAAAAAAAMAAAAJAAYAAAAAAAMAAAAKAAYAAAAAAAMAAAAKAAUAAAAAAAMAAAAJAAUAAAAAAAMAAAAIAAUAAAAAAAMAAAAHAAUAAAAAAAMAAAAAAAIAAAAAAAMAAAA=")
 tile_set = SubResource("TileSet_3p48g")
 script = ExtResource("1_mdyfl")
 

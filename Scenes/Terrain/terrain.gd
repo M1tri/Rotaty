@@ -8,6 +8,8 @@ extends TileMapLayer
 
 func _ready() -> void:
 	debug_panel.size = Vector2(width * 16, height * 16)
+	@warning_ignore("integer_division")
+	set_cell(Vector2i(width/2, height/2), 0, Vector2i(3, 3))
 
 func rotate_tiles() -> void:
 	var tiles = {}
