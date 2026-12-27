@@ -27,3 +27,7 @@ func draw_grid() -> void:
 			draw_line(Vector2(0, x), Vector2(y, x), Color.GRAY, 1)
 			x += TILE_SIZE
 		y += TILE_SIZE
+
+func toggle_grid():
+	grid_enabled = not grid_enabled
+	queue_redraw()

@@ -1,0 +1,32 @@
+{
+	"height": 15,
+	"name": "mem",
+	"tiles": [
+		{
+			"atlas_coords": "(0, 0)",
+			"atlas_id": 0,
+			"position": [
+				0,
+				0
+			]
+		},
+		{
+			"atlas_coords": "(1, 0)",
+			"atlas_id": 0,
+			"position": [
+				7,
+				7
+			]
+		},
+		{
+			"atlas_coords": "(0, 0)",
+			"atlas_id": 1,
+			"position": [
+				14,
+				14
+			]
+		}
+	],
+	"version": 1,
+	"width": 15
+}

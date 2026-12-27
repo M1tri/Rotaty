@@ -1,0 +1,14 @@
+[remap]
+
+importer="image"
+type="Image"
+uid="uid://b7jiguc86gcin"
+path="res://.godot/imported/brick_single.png-dba64c2f0e8d9c95e211d2738a690222.image"
+
+[deps]
+
+source_file="res://Assets/Tileset/editor-sprites/brick_single.png"
+dest_files=["res://.godot/imported/brick_single.png-dba64c2f0e8d9c95e211d2738a690222.image"]
+
+[params]
+
