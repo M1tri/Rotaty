@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ck06vwvvodoxi"]
+
+[ext_resource type="Script" uid="uid://c7jkfuivh2d4n" path="res://Scenes/LevelSelect/level_select.gd" id="1_v1hnc"]
+
+[node name="LevelSelect" type="Control" unique_id=1752163233]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v1hnc")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2004549293]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=83487927]
+layout_mode = 2
+size_flags_horizontal = 4

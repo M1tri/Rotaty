@@ -224,9 +224,9 @@
 				3
 			]
 		},
-				{
-			"path": "brick_single.png",
-			"atlas_id": 0,
+		{
+			"path" : "brick_single.png",
+			"atlas_id" : 0,
 			"atlas_coords": [
 				0,
 				0

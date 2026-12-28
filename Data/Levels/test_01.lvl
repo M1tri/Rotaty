@@ -1,0 +1,250 @@
+{
+	"height": 15,
+	"name": "test_01",
+	"tiles": [
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				2,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				2,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				2,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				3,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				3,
+				11
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				3,
+				12
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				3,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				3,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				4,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				4,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				4,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				5,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				6,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				7,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				1,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				7,
+				7
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				8,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				9,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				10,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				11,
+				3
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				11,
+				4
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				11,
+				5
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				11,
+				6
+			]
+		}
+	],
+	"version": 1,
+	"width": 15
+}

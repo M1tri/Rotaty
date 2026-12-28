@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://us6r6mus2tfk"]
+
+[ext_resource type="PackedScene" uid="uid://dbmk33xhiw8n8" path="res://Scenes/LevelTiles/level_tiles.tscn" id="1_g3tgg"]
+[ext_resource type="Script" uid="uid://bejehsd6gumyl" path="res://Scenes/LevelEditor/editor_level_tiles.gd" id="3_ydix2"]
+[ext_resource type="Script" uid="uid://cjj16kgmrs6i5" path="res://Scenes/LevelEditor/level_border.gd" id="4_ajksp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xnggc"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[node name="LevelTiles" unique_id=93005513 instance=ExtResource("1_g3tgg")]
+script = ExtResource("3_ydix2")
+
+[node name="LevelBorder" type="Panel" parent="." index="0" unique_id=93075806]
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xnggc")
+script = ExtResource("4_ajksp")

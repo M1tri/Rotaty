@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dbmk33xhiw8n8"]
+
+[ext_resource type="Script" uid="uid://bu83uiho6awbo" path="res://Scenes/LevelTiles/level_tiles.gd" id="1_jijjw"]
+[ext_resource type="TileSet" uid="uid://cq2olvgvuqvl0" path="res://Scenes/LevelTiles/tile_set.tres" id="1_ru8k7"]
+
+[node name="LevelTiles" type="Node2D" unique_id=868287838]
+script = ExtResource("1_jijjw")
+
+[node name="LevelTileLayer" type="TileMapLayer" parent="." unique_id=93005513]
+texture_filter = 1
+tile_set = ExtResource("1_ru8k7")
