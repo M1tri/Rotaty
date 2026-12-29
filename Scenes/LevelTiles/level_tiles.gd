@@ -12,7 +12,7 @@ func place_cell(pos : Vector2i, atlas_id : int, atlas_coords : Vector2i):
 func delete_cell(pos : Vector2i):
 	level_tiles.set_cell(pos, -1, Vector2i(-1, -1))
 
-func rotate_tiles() -> void:
+func rotate_tiles(clockwise : bool = false) -> void:
 	var tiles = {}
 	
 	for x in range(0, width):
@@ -25,14 +25,14 @@ func rotate_tiles() -> void:
 				var new_atlas_coords : Vector2i = level_tiles.get_cell_atlas_coords(cell)
 				
 				if not rotation_invariant:
-					new_atlas_coords.y = (new_atlas_coords.y + 1) % 4
+					new_atlas_coords.y = (new_atlas_coords.y + 1) % 4 if not clockwise else posmod((new_atlas_coords.y - 1), 4) 
 				
 				tiles[cell] = [level_tiles.get_cell_source_id(cell), new_atlas_coords]
 	
 	level_tiles.clear()
 	
 	for cell in tiles:
-		var new_coords = Vector2i(cell.y, width - 1 - cell.x)
+		var new_coords = Vector2i(cell.y, width - 1 - cell.x) if not clockwise else Vector2i(height-1-cell.y, cell.x)
 		level_tiles.set_cell(new_coords, tiles[cell][0], tiles[cell][1])
 	
 	var tmp = width
@@ -44,7 +44,7 @@ func get_tile_data() -> Array:
 	for x in range(height):
 		for y in range(width):
 			var cell : Vector2i = Vector2i(x, y)
-			if level_tiles.get_cell_source_id(cell) != -1:
+			if level_tiles.get_cell_source_id(cell) != -1 and level_tiles.get_cell_source_id(cell) != 2:
 				tile_data.append({
 					"position" : [cell.x, cell.y],
 					"atlas_id" : level_tiles.get_cell_source_id(cell),

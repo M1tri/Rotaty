@@ -2,6 +2,11 @@
 
 [ext_resource type="Script" uid="uid://dmye5tibt0yvw" path="res://Scenes/Player/player.gd" id="1_a3d8c"]
 [ext_resource type="Texture2D" uid="uid://bq81rm75mrbcv" path="res://Assets/Character/small_mario.png" id="1_uvnfx"]
+[ext_resource type="Script" uid="uid://b2np0xr13xh7y" path="res://Scripts/StateMachine/StateMachine.gd" id="3_xpcdj"]
+[ext_resource type="Script" uid="uid://delaqkc1aquf8" path="res://Scenes/Player/PlayerStates/player_ground_state.gd" id="4_mtuoh"]
+[ext_resource type="Script" uid="uid://cua8pjj4i3f26" path="res://Scenes/Player/PlayerStates/player_inactive_state.gd" id="5_htcer"]
+[ext_resource type="Script" uid="uid://rw00g4j6i3ly" path="res://Scenes/Player/PlayerStates/player_rotating_level_state.gd" id="6_dd0ac"]
+[ext_resource type="Script" uid="uid://b8f6cgthj8ncu" path="res://Scenes/Player/PlayerStates/player_air_state.gd" id="7_0u5uq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a3d8c"]
 atlas = ExtResource("1_uvnfx")
@@ -63,10 +68,10 @@ height = 16.0
 [node name="Player" type="CharacterBody2D" unique_id=588040075]
 script = ExtResource("1_a3d8c")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1366989177]
+[node name="AnimatedSprite" type="AnimatedSprite2D" parent="." unique_id=1366989177]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_0u5uq")
-animation = &"run"
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=762697007]
 shape = SubResource("CapsuleShape2D_lscpc")
@@ -74,3 +79,28 @@ shape = SubResource("CapsuleShape2D_lscpc")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=289632638]
 zoom = Vector2(2, 2)
 limit_bottom = 240
+
+[node name="StateMachine" type="Node" parent="." unique_id=1622289571 node_paths=PackedStringArray("init_state")]
+script = ExtResource("3_xpcdj")
+init_state = NodePath("PlayerInactiveState")
+metadata/_custom_type_script = "uid://b2np0xr13xh7y"
+
+[node name="PlayerGroundState" type="Node" parent="StateMachine" unique_id=1079226843 node_paths=PackedStringArray("player")]
+script = ExtResource("4_mtuoh")
+player = NodePath("../..")
+metadata/_custom_type_script = "uid://delaqkc1aquf8"
+
+[node name="PlayerInactiveState" type="Node" parent="StateMachine" unique_id=277736694 node_paths=PackedStringArray("player")]
+script = ExtResource("5_htcer")
+player = NodePath("../..")
+metadata/_custom_type_script = "uid://cua8pjj4i3f26"
+
+[node name="PlayerRotatingLevelState" type="Node" parent="StateMachine" unique_id=1363263939 node_paths=PackedStringArray("player")]
+script = ExtResource("6_dd0ac")
+player = NodePath("../..")
+metadata/_custom_type_script = "uid://rw00g4j6i3ly"
+
+[node name="PlayerAirState" type="Node" parent="StateMachine" unique_id=1584755388 node_paths=PackedStringArray("player")]
+script = ExtResource("7_0u5uq")
+player = NodePath("../..")
+metadata/_custom_type_script = "uid://b8f6cgthj8ncu"

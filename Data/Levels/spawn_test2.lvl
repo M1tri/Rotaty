@@ -1,7 +1,33 @@
 {
 	"height": 15,
-	"name": "test_01",
+	"name": "spawn_test2",
+	"spawn_tile": [
+		8,
+		11
+	],
 	"tiles": [
+		{
+			"atlas_coords": [
+				6,
+				0
+			],
+			"atlas_id": 1,
+			"position": [
+				0,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				6,
+				0
+			],
+			"atlas_id": 1,
+			"position": [
+				1,
+				14
+			]
+		},
 		{
 			"atlas_coords": [
 				0,
@@ -10,7 +36,7 @@
 			"atlas_id": 0,
 			"position": [
 				2,
-				3
+				12
 			]
 		},
 		{
@@ -33,28 +59,6 @@
 			"position": [
 				2,
 				14
-			]
-		},
-		{
-			"atlas_coords": [
-				0,
-				0
-			],
-			"atlas_id": 0,
-			"position": [
-				3,
-				3
-			]
-		},
-		{
-			"atlas_coords": [
-				0,
-				0
-			],
-			"atlas_id": 0,
-			"position": [
-				3,
-				11
 			]
 		},
 		{
@@ -98,7 +102,7 @@
 			"atlas_id": 0,
 			"position": [
 				4,
-				3
+				12
 			]
 		},
 		{
@@ -125,35 +129,24 @@
 		},
 		{
 			"atlas_coords": [
-				0,
+				6,
 				0
 			],
-			"atlas_id": 0,
+			"atlas_id": 1,
 			"position": [
 				5,
-				3
+				14
 			]
 		},
 		{
 			"atlas_coords": [
-				0,
+				6,
 				0
 			],
-			"atlas_id": 0,
+			"atlas_id": 1,
 			"position": [
 				6,
-				3
-			]
-		},
-		{
-			"atlas_coords": [
-				0,
-				0
-			],
-			"atlas_id": 0,
-			"position": [
-				7,
-				3
+				14
 			]
 		},
 		{
@@ -174,8 +167,63 @@
 			],
 			"atlas_id": 0,
 			"position": [
+				7,
+				12
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				7,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				7,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
 				8,
-				3
+				12
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				8,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				8,
+				14
 			]
 		},
 		{
@@ -186,7 +234,7 @@
 			"atlas_id": 0,
 			"position": [
 				9,
-				3
+				12
 			]
 		},
 		{
@@ -195,9 +243,42 @@
 				0
 			],
 			"atlas_id": 0,
+			"position": [
+				9,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				9,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				6,
+				0
+			],
+			"atlas_id": 1,
 			"position": [
 				10,
-				3
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				6,
+				0
+			],
+			"atlas_id": 1,
+			"position": [
+				11,
+				14
 			]
 		},
 		{
@@ -207,8 +288,8 @@
 			],
 			"atlas_id": 0,
 			"position": [
-				11,
-				3
+				12,
+				12
 			]
 		},
 		{
@@ -218,8 +299,8 @@
 			],
 			"atlas_id": 0,
 			"position": [
-				11,
-				4
+				12,
+				13
 			]
 		},
 		{
@@ -229,8 +310,8 @@
 			],
 			"atlas_id": 0,
 			"position": [
-				11,
-				5
+				12,
+				14
 			]
 		},
 		{
@@ -240,8 +321,63 @@
 			],
 			"atlas_id": 0,
 			"position": [
-				11,
-				6
+				13,
+				12
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				13,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				13,
+				14
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				14,
+				12
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				14,
+				13
+			]
+		},
+		{
+			"atlas_coords": [
+				0,
+				0
+			],
+			"atlas_id": 0,
+			"position": [
+				14,
+				14
 			]
 		}
 	],

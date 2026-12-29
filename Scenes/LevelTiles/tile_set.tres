@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://do1qmvceodcb6" path="res://Assets/Tileset/brick.png" id="1_4d3wa"]
 [ext_resource type="Texture2D" uid="uid://co2tl345sofse" path="res://Assets/Tileset/extras.png" id="2_qvpes"]
+[ext_resource type="Texture2D" uid="uid://djhqw0tl0wl2a" path="res://Assets/Tileset/start_sprite.png" id="3_qvpes"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vteww"]
 texture = ExtResource("1_4d3wa")
@@ -42,9 +43,15 @@ texture = ExtResource("2_qvpes")
 5:3/0 = 0
 6:3/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_te4j6"]
+texture = ExtResource("3_qvpes")
+0:0/0 = 0
+0:0/0/custom_data_0 = true
+
 [resource]
 physics_layer_0/collision_layer = 1
 custom_data_layer_0/name = "Invariant"
 custom_data_layer_0/type = 1
 sources/0 = SubResource("TileSetAtlasSource_vteww")
 sources/1 = SubResource("TileSetAtlasSource_eyld0")
+sources/2 = SubResource("TileSetAtlasSource_te4j6")

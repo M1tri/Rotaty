@@ -20,9 +20,9 @@ var height : int = -1
 func _ready() -> void:
 	player.paused = true
 	
-	player.start_rotating.connect(begin_rotating)
-	player.rotate_level.connect(rotate_preview)
-	player.confirm_rotation.connect(confirm_rotation)
+	player.signal_start_rotating.connect(begin_rotating)
+	player.signal_rotate_level.connect(rotate_preview)
+	player.signal_confirm_rotation.connect(confirm_rotation)
 	
 	level_select.load_level.connect(load_level)
 
@@ -46,13 +46,14 @@ func begin_rotating():
 	preview_texture_rect.texture = texture
 	preview_texture_rect.pivot_offset = Vector2(width * 16, height * 16) / 2
 
-func rotate_preview():
-	level_tiles.rotate_tiles()
+func rotate_preview(clockwise : bool):
+	level_tiles.rotate_tiles(clockwise)
+	var angle : float = -PI/2 if not clockwise else PI/2
 	var rotation_tween : Tween = create_tween()
 	rotation_tween.tween_property(
 		preview_texture_rect,
 		"rotation",
-		preview_texture_rect.rotation - PI / 2,
+		preview_texture_rect.rotation + angle,
 		.5
 	)
 
@@ -75,4 +76,10 @@ func load_level(level_path : String):
 	subviewport_container.show()
 	preview_texture.show()
 	
+	var spawn_tile : Vector2i = Vector2i(
+		level_data[Global.LEVEL_DATA_SPAWN_TILE][0],
+		level_data[Global.LEVEL_DATA_SPAWN_TILE][1]
+	)  
+	
+	player.position = 16 * spawn_tile
 	player.paused = false

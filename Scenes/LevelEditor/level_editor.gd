@@ -27,6 +27,8 @@ func _ready() -> void:
 	read_tiles_from_index()
 	for tile in tiles:
 		tile_grid.add_tile_to_grid(tile)
+	
+	level_tiles.place_cell(spawn_tile, START_ICON_ATLAS, Vector2i.ZERO)
 
 func _process(_delta: float) -> void:
 	cursor_sprite.position = get_global_mouse_position()
@@ -72,6 +74,12 @@ func tile_hovered(tile_pos : Vector2i):
 	if tile_pos.y < 0 or tile_pos.y >= level_size:
 		return
 	
+	if selected_tile_src_id == START_ICON_ATLAS:
+		return
+	
+	if tile_pos == spawn_tile:
+		return
+	
 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
 		level_tiles.place_cell(tile_pos, selected_tile_src_id, selected_tile_atlass_coords)
 	elif Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
@@ -84,8 +92,15 @@ func tile_clicked(tile_pos : Vector2i, left_click : bool):
 	if tile_pos.y < 0 or tile_pos.y >= level_size:
 		return
 	
+	if tile_pos == spawn_tile:
+		return
+	
 	if left_click:
 		level_tiles.place_cell(tile_pos, selected_tile_src_id, selected_tile_atlass_coords)
+		if selected_tile_src_id == START_ICON_ATLAS:
+			if spawn_tile != tile_pos:
+				level_tiles.delete_cell(spawn_tile)
+			spawn_tile = tile_pos
 	else:
 		level_tiles.delete_cell(tile_pos)
 
@@ -116,10 +131,21 @@ func _on_button_pressed() -> void:
 		"version" : version,
 		"width" : level_size,
 		"height" : level_size,
-		"tiles" : level_tiles.level_tiles.get_tile_data()
+		"tiles" : level_tiles.get_tile_data(),
+		"spawn_tile" : [spawn_tile.x, spawn_tile.y]
 	}
 	
 	var json = JSON.stringify(level_data, "\t")
 	var file = FileAccess.open(levels_folder_path + level_name + ".lvl", FileAccess.WRITE)
 	file.store_string(json)
 	file.close()
+
+const START_ICON_ATLAS : int = 2
+
+var spawn_tile : Vector2i = Vector2i(0, 0)
+func _on_set_spawn_button_pressed() -> void:
+	var texture = ImageTexture.create_from_image(load("res://Assets/Tileset/editor-sprites/start_sprite.png"))
+	cursor_sprite.texture = texture
+	selected_tile_src_id = START_ICON_ATLAS
+	selected_tile_atlass_coords = Vector2i.ZERO
+	

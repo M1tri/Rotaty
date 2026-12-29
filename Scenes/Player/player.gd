@@ -1,46 +1,38 @@
 class_name Player
 extends CharacterBody2D
 
+const STATE_INACTIVE : String = "playerinactivestate"
+const STATE_GROUND : String = "playergroundstate"
+const STATE_ROTATING_LEVEL : String = "playerrotatinglevelstate"
+const STATE_AIR : String = "playerairstate"
+
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
-signal start_rotating
-signal rotate_level
-signal confirm_rotation
+signal signal_start_rotating
+signal signal_rotate_level(clockwise : bool)
+signal signal_confirm_rotation
 
 var is_rotating : bool = false
 
 var paused : bool = true
 
-func _physics_process(delta: float) -> void:
-	if paused:
-		return
-	
-	if is_rotating:
-		if Input.is_action_just_pressed("rotate_level"):
-			rotate_level.emit()
-		elif Input.is_action_just_pressed("confirm_rotation"):
-			confirm_rotation.emit()
-			is_rotating = false
-		return
-	
-	if not is_on_floor():
-		velocity += get_gravity() * delta
+const ANIMATION_IDLE : StringName = "idle"
+const ANIMATION_RUN : StringName = "run"
+const ANIMATION_JUMP : StringName = "jump"
 
-	# Handle jump.
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+const gravity : Vector2 = Vector2(0, 980)
 
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
-	var direction := Input.get_axis("ui_left", "ui_right")
-	if direction:
-		velocity.x = direction * SPEED
-	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
-	
-	if Input.is_action_just_pressed("rotate_level"):
-		is_rotating = true
-		start_rotating.emit()
-	
+@onready var sprite : AnimatedSprite2D = $AnimatedSprite
+
+func _physics_process(_delta: float) -> void:
 	move_and_slide()
+
+func start_level_rotation():
+	signal_start_rotating.emit()
+
+func rotate_level(clockwise : bool = false):
+	signal_rotate_level.emit(clockwise)
+
+func confirm_rotation():
+	signal_confirm_rotation.emit()
